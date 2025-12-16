@@ -1,0 +1,31 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="300" height="200" fill="#f0f9ff"/>
+  
+  <!-- Title -->
+  <text x="150" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1e40af">
+    Sample Diagram
+  </text>
+  
+  <!-- Boxes -->
+  <rect x="50" y="50" width="80" height="60" fill="#3b82f6" rx="5"/>
+  <rect x="170" y="50" width="80" height="60" fill="#10b981" rx="5"/>
+  <rect x="110" y="130" width="80" height="60" fill="#f59e0b" rx="5"/>
+  
+  <!-- Box Labels -->
+  <text x="90" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="white">Component</text>
+  <text x="210" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="white">Props</text>
+  <text x="150" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="white">State</text>
+  
+  <!-- Arrows -->
+  <path d="M 130 80 L 170 80" stroke="#6b7280" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 90 110 L 140 130" stroke="#6b7280" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 210 110 L 160 130" stroke="#6b7280" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#6b7280"/>
+    </marker>
+  </defs>
+</svg>
