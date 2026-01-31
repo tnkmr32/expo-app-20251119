@@ -61,20 +61,6 @@ export default function HomeScreen() {
       onTouchEnd={handleTouchEnd}
       onTouchCancel={handleTouchEnd}
     >
-      {/* スワイプ中の直線を描画 */}
-      {touchStart && touchCurrent && (
-        <Svg style={styles.svgOverlay} pointerEvents="none">
-          <Line
-            x1={touchStart.x}
-            y1={touchStart.y}
-            x2={touchCurrent.x}
-            y2={touchCurrent.y}
-            stroke="red"
-            strokeWidth="3"
-          />
-        </Svg>
-      )}
-
       <ParallaxScrollView
         headerBackgroundColor={{ light: "#A1CEDC", dark: "#1D3D47" }}
         headerImage={
