@@ -21,6 +21,15 @@ Conventional Commits 仕様を使用して、標準化された意味のある g
 [optional footer(s)]
 ```
 
+以下は英語で記載してください：
+- `type`
+- `scope`
+
+以下は日本語で記載してください：
+- `description`
+- `body`
+- `footer`
+
 ## コミットタイプ
 
 | Type       | 目的                                    |
