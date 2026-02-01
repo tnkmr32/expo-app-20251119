@@ -93,8 +93,8 @@ export default function TodoScreen() {
       prevTasks.map((task) =>
         task.taskId === taskId
           ? { ...task, isCompleted: !task.isCompleted, updatedAt: new Date() }
-          : task
-      )
+          : task,
+      ),
     );
   }, []);
 
@@ -133,8 +133,8 @@ export default function TodoScreen() {
               color: isSelected
                 ? "white"
                 : isDark
-                ? Colors.dark.text
-                : "#6b7280",
+                  ? Colors.dark.text
+                  : "#6b7280",
               fontWeight: isSelected ? "600" : "400",
             },
           ]}
@@ -224,6 +224,7 @@ export default function TodoScreen() {
         }
       />
 
+      {/* FAB Button */}
       {/* FAB Button */}
       <TouchableOpacity
         style={styles.fab}

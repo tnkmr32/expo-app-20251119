@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "playwright": {
+      "command": "/opt/homebrew/bin/node",
+      "args": ["/opt/homebrew/bin/npx", "@playwright/mcp@latest"],
+      "env": {
+        "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  }
+}
